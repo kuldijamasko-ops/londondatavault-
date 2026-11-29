@@ -41,33 +41,19 @@ export const TIERS: Tier[] = [
   {
     id: "pro",
     name: "Pro",
-    tagline: "All London boroughs, with filtering and saved searches",
+    tagline: "Our 2 current London boroughs, with filtering and saved searches",
     price: 499,
     priceLabel: "£499",
     intervalLabel: "/mo",
     featured: true,
     features: [
-      "All London boroughs",
+      "The 2 London boroughs we cover today — Hounslow and Camden",
+      "More boroughs added as councils publish their data",
       "Everything in Starter",
       "Borough filtering & saved searches",
       "Weekly distress-signal digest",
     ],
     cta: "Go Pro",
-  },
-  {
-    id: "enterprise",
-    name: "Enterprise",
-    tagline: "White-label data feed, API access & a dedicated watch report",
-    price: 1250,
-    priceLabel: "From £1,250",
-    intervalLabel: "/mo",
-    features: [
-      "White-label data feed",
-      "Custom borough filtering",
-      "API access",
-      "Dedicated distress-signal watch report",
-    ],
-    cta: "Get Enterprise",
   },
 ];
 

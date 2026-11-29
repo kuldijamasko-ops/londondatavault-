@@ -53,7 +53,7 @@ export const Route = createFileRoute("/pricing")({
       {
         name: "description",
         content:
-          "Distress signals from published UK council business-rates data — commercial properties recorded as empty or receiving exemption relief, each with address, ratepayer and rateable value. Starter £199/mo, Pro £499/mo, Enterprise from £1,250/mo.",
+          "Distress signals from published UK council business-rates data — commercial properties recorded as empty or receiving exemption relief, each with address, ratepayer and rateable value. Starter £199/mo, Pro £499/mo.",
       },
     ],
   }),
