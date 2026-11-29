@@ -41,7 +41,7 @@ export const TIERS: Tier[] = [
   {
     id: "pro",
     name: "Pro",
-    tagline: "All London boroughs plus qualified international buyer leads",
+    tagline: "All London boroughs, with filtering and saved searches",
     price: 499,
     priceLabel: "£499",
     intervalLabel: "/mo",
@@ -49,7 +49,6 @@ export const TIERS: Tier[] = [
     features: [
       "All London boroughs",
       "Everything in Starter",
-      "International buyer lead access",
       "Borough filtering & saved searches",
       "Weekly distress-signal digest",
     ],
