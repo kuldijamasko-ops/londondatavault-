@@ -6,7 +6,13 @@ export const Route = createFileRoute("/staging")({
 
 function StagingLayout() {
   return (
-    <div className="flex min-h-screen bg-gray-50 dark:bg-gray-900">
+    <div
+      className="flex min-h-screen bg-cover bg-center bg-fixed bg-no-repeat"
+      style={{
+        backgroundImage:
+          "linear-gradient(180deg, rgba(6,10,22,0.65) 0%, rgba(6,10,22,0.65) 100%), radial-gradient(circle at 18% 12%, rgba(56,132,255,0.30) 0%, rgba(56,132,255,0) 55%), radial-gradient(circle at 84% 80%, rgba(212,175,55,0.24) 0%, rgba(212,175,55,0) 55%), url('/bg-london-night.jpg')",
+      }}
+    >
       <aside className="w-64 bg-white border-r border-gray-200 dark:bg-gray-800 dark:border-gray-700">
         <div className="p-6">
           <h1 className="text-xl font-bold text-indigo-600 dark:text-indigo-400">LondonRE DataVault</h1>
